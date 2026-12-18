@@ -7,7 +7,7 @@ In version 1.0, core members, external contributors and maintainers all use the 
 
 ## 2. Workflow
 1. Find or create an issue and discuss major changes before starting.
-2. Fork the Norouz Club repository into your personal GitHub account.
+2. Fork the Nowruz Club repository into your personal GitHub account.
 3. Sync your fork with the correct upstream target branch (`main` or `develop`, according to the project).
 4. Create a working branch in your fork, e.g. `feature/25-calendar-view`, `fix/26-date-format` or `docs/27-readme`.
 5. Make and test changes; push to your personal fork.
@@ -37,7 +37,7 @@ Personal fork: feature/25-calendar-view
                    |
                    | Pull Request + Review
                    v
-Norouz Club repository: main (or develop)
+Nowruz Club repository: main (or develop)
 ```
 
 ## 6. AI contribution placeholder
