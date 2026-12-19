@@ -1,0 +1,25 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Personal agent settings and sessions
+/.claude/settings.local.json
+CLAUDE.local.md
+/.codex/auth.json
+/.codex/config.toml
+/.codex/sessions/
+/ai/local/
+/ai/temp/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db

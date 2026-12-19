@@ -18,6 +18,7 @@ A simple, shared GitHub process for Nowruz Club projects, from HTML pages to ope
 | Document | Purpose |
 |---|---|
 | [Project Management](PROJECT_MANAGEMENT.md) | Propose projects, create repositories and manage issues |
+| [Project registry](PROJECT_REGISTRY.md) | Allocate IDs and track ownership and status |
 | [Contribution Guide](CONTRIBUTING.md) | Fork, branch, submit and review changes |
 | [Governance](GOVERNANCE.md) | Roles, permissions and basic security |
 
@@ -28,7 +29,7 @@ Proposal → Team approval → Repository setup → Issues → Fork and PR → R
 Open an issue or submit a PR to this governance repository. The team reviews and agrees on changes before adopting a new version.
 
 ## Project templates
-Copy the relevant files from [templates](templates/README.md) into each new repository. Every project must have an `ONBOARDING.md`.
+Follow the [naming rules](PROJECT_MANAGEMENT.md#2-create-the-repository) and [starter setup guide](templates/README.md) for a [new project](templates/project-template/README.md). For individual documents, copy the relevant files from [templates](templates/README.md) into each new repository. Every project must have an `ONBOARDING.md`.
 
 ## AI contribution (reserved)
 See [AI contribution placeholder](CONTRIBUTING.md#6-ai-contribution-placeholder).

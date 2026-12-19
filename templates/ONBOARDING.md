@@ -1,10 +1,6 @@
 # [Project name] — Onboarding
 
-## Overview
-- Purpose: [what the project does]
-- Repository: [URL]
-- Maintainer / backup: [GitHub usernames]
-- Reviewers: [team or usernames]
+See the [project README](../README.md) for the project ID, purpose, repository and maintainers.
 
 ## Getting started
 - Prerequisites: [tools and versions]
@@ -16,16 +12,15 @@
 
 ## First contribution
 - Issues / project board: [links]
-- Branching strategy: [link to docs/BRANCHING_STRATEGY.md]
-- Governance / contribution guide: [central repository links]
-- Create a branch in your fork and open a PR to the project-defined upstream target.
+- Check the [branching strategy](BRANCHING_STRATEGY.md) for reviewers, required checks and the PR target.
+- Follow the [central contribution guide](https://github.com/NowruzClub/NowruzClub-Project-Governance/blob/main/CONTRIBUTING.md) for the fork and PR workflow.
 
 ## Deployment (if applicable)
 - Hosting / environments: [details or N/A]
 - Release and rollback instructions: [link or N/A]
 
 ## AI contribution
-[TBD — follow central governance and existing human review rules.]
+AI tools are optional. If present, read `AGENTS.md` before using them. See the [central AI policy](https://github.com/NowruzClub/NowruzClub-Project-Governance/blob/main/CONTRIBUTING.md#6-ai-contribution-placeholder).
 
 ## Help
 - Contact / discussion channel: [link]

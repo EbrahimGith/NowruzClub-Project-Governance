@@ -1,4 +1,6 @@
 # [Proposal] Project name
+- Proposed repository slug:
+- Project ID (complete after approval and registration):
 - Purpose / users:
 - Initial scope:
 - Maintainer / backup:

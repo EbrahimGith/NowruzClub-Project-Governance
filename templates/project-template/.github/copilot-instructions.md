@@ -1,0 +1,1 @@
+Follow the [shared project instructions](../AGENTS.md). Read onboarding and the branching strategy. Run documented checks and report results. Use personal forks and reviewed PRs. Never expose secrets, bypass checks, merge autonomously or perform privileged deployments.

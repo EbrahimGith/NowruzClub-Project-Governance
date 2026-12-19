@@ -3,10 +3,12 @@
 [Back to overview](README.md)
 
 ## 1. Propose a project
-Open an issue in `project-governance` using this template:
+Open an issue in this governance repository using this template:
 
 ```markdown
 Title: [Proposal] Project name
+Proposed repository slug:
+Project ID (after approval and registration):
 Purpose / problem:
 Expected users:
 Initial scope:
@@ -22,13 +24,15 @@ Definition of done:
 The team reviews the proposal, agrees on scope and ownership, and records approval in the issue before creating a repository. A shared GitHub Projects board is optional for tracking proposals and active projects.
 
 ## 2. Create the repository
-An authorized admin creates the repository in Nowruz Club.
+After team approval, record the next available ID in the [central registry](PROJECT_REGISTRY.md) through a reviewed PR. Once merged, add the assigned ID to the proposal. An authorized admin then creates the repository in Nowruz Club.
 
-- Use a short lowercase name, e.g. `meeting-banners` or `open-calendar`.
+- Use `NWC-0001-project-name` for new repositories. Combine the assigned uppercase NWC ID with a short lowercase slug of letters and digits separated by single hyphens, e.g. `NWC-0001-meeting-banners`.
+- Keep existing repository names unless the team approves a rename.
+- Update the registry with the repository URL and current status through a follow-up PR.
 - Choose public or private visibility deliberately; confirm that forking is permitted before inviting contributors.
 - Add a README with purpose, setup instructions, maintainer and contribution rules.
 - Choose a license before publishing open-source code; check third-party licenses.
-- Document the project branching strategy in its README or `docs/BRANCHING_STRATEGY.md`.
+- Document the project branching strategy in its README or `governance/BRANCHING_STRATEGY.md`.
 - Enable Issues, assign reviewers and configure branch protection as described in [Governance](GOVERNANCE.md).
 - Link the repository to the approved proposal.
 
@@ -61,4 +65,4 @@ Record the chosen strategy, protected branches, PR targets and release process i
 Deployment is optional: GitHub Pages, Coolify or another platform may be used as appropriate. For hosted services, document deployment, rollback and backup steps.
 
 ## 5. Project onboarding and templates
-Use the [template folder](templates/README.md) when creating a project. Copy `ONBOARDING.md` and `BRANCHING_STRATEGY.md` into the new repository and complete the placeholders before inviting contributors. The maintainer keeps onboarding instructions current. Copy issue and PR templates into `.github/` as needed. Link onboarding from the project README. Never include actual secrets.
+Follow the [starter setup guide](templates/README.md) to copy the full project template. If using individual templates instead, follow the same destination paths. Keep the required root `ONBOARDING.md` as a link to the detailed guide. Store that guide and the branching strategy in `governance/`. Complete the placeholders before inviting contributors. The maintainer keeps onboarding instructions current. Copy issue and PR templates into `.github/` as needed. Link onboarding from the project README. Never include actual secrets.
