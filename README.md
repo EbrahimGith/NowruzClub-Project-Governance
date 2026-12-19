@@ -1,12 +1,12 @@
-# Norowz Club Project Governance
+# Nowruz Club Project Governance
 
 **Version 1.0 — Draft for team review**
 
 ## Purpose
-A simple, shared GitHub process for Norouz Club projects, from HTML pages to open-source applications.
+A simple, shared GitHub process for Nowruz Club projects, from HTML pages to open-source applications.
 
 ## Core rules
-- All official repositories belong to the Nowroz Club organization.
+- All official repositories belong to the Nowruz Club organization.
 - Each independent project has its own repository and a responsible maintainer.
 - In version 1.0, **everyone contributes through a personal fork and a pull request**, including maintainers when contributing changes.
 - No direct pushes to protected upstream branches.

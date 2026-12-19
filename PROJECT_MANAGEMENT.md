@@ -22,7 +22,7 @@ Definition of done:
 The team reviews the proposal, agrees on scope and ownership, and records approval in the issue before creating a repository. A shared GitHub Projects board is optional for tracking proposals and active projects.
 
 ## 2. Create the repository
-An authorized admin creates the repository in Norouz Club.
+An authorized admin creates the repository in Nowruz Club.
 
 - Use a short lowercase name, e.g. `meeting-banners` or `open-calendar`.
 - Choose public or private visibility deliberately; confirm that forking is permitted before inviting contributors.
