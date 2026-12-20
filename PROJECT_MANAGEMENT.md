@@ -3,6 +3,19 @@
 [Back to overview](README.md)
 
 ## 1. Propose a project
+
+```mermaid
+flowchart TD
+    A[Open a proposal issue] --> B[Record core team approval]
+    B --> C[Reserve the project ID through a merged registry PR]
+    C --> D[Add the ID to the proposal]
+    D --> E[Authorized admin creates the NWC repository]
+    E --> F[Copy the governance template into a branch of your fork]
+    F --> G[Complete placeholders and verify setup]
+    G --> H[Submit the setup PR for review]
+    E --> I[Update the registry URL and status by PR]
+```
+
 Open an issue in this governance repository using this template:
 
 ```markdown

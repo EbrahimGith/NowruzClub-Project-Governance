@@ -6,6 +6,19 @@
 In version 1.0, core members, external contributors and maintainers all use the same fork-based contribution workflow. No contributor needs upstream Write access simply to submit code.
 
 ## 2. Workflow
+
+```mermaid
+flowchart TD
+    A[Find or open an issue] --> B[Create a branch in your synced fork]
+    B --> C[Work without AI]
+    B --> D[Work with AI assistance]
+    C --> E[Test and push to your fork]
+    D --> E
+    E --> F[Open an upstream pull request]
+    F --> G[Resolve feedback, obtain independent human approval and pass required checks]
+    G --> H[Authorized maintainer merges]
+```
+
 1. Find or create an issue and discuss major changes before starting.
 2. Fork the Nowruz Club repository into your personal GitHub account.
 3. Sync your fork with the correct upstream target branch (`main` or `develop`, according to the project).
